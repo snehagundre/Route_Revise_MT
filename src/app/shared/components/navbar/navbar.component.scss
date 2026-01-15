@@ -1,0 +1,25 @@
+.nav-item.active .nav-link{
+    color: orangered;
+    font-size: large;
+    font-weight: bolder;
+    background-color: aquamarine;
+    border-radius: 30px;
+    padding: 10px;
+}
+.nav-item .nav-link{
+    color: hsl(0, 0%, 100%);
+    font-size: large;
+    font-weight: bolder;
+}
+.nav-item .nav-link:hover{
+    background-color: aquamarine;
+    border-radius: 30px;
+    padding: 10px;
+    color: orangered;
+     font-size: large;
+    font-weight: bolder;
+}
+.navbar {
+  background: linear-gradient(90deg, #1565c0 0%, #1e88e5 50%, #2196f3 100%);
+  color: #fff;
+}

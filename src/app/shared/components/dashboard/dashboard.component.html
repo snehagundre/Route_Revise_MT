@@ -1,0 +1,13 @@
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-10 offset-md-1">
+            <button class="btn btn-outline-primary mr-2" routerLink="/prodDash">Go To Products(using routerlink)</button>
+            <button class="btn btn-outline-warning mr-2" routerLink="/usersDash">Go To users(using routerlink)</button>
+            <button class="btn btn-outline-primary" routerLink="/fairsDash">Go To Products(using routerlink)</button>
+            <hr>
+             <button class="btn btn-outline-primary mr-2" (click)="goToProducts()" >Go To Products (Router Service)</button>
+            <button class="btn btn-outline-warning mr-2" (click)="goToUsers()">Go To users(Router Service)</button>
+            <button class="btn btn-outline-primary" (click)="goToFairs()">Go To Fairs(Router Service)</button>
+        </div>
+    </div>
+</div>

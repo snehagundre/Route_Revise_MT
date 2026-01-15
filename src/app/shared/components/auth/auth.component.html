@@ -1,0 +1,56 @@
+
+<main class="main">
+    <div class="card">
+        <div class="card-body">
+            <h2>{{AllredyHasAccount ? 'Log In' : 'Sign In '}}</h2>
+             <ng-container *ngIf="AllredyHasAccount">
+            <form #LogInForm="ngForm" (ngSubmit)="onLogIn()">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" class="form-control" ngModel 
+                name="email" #logInEmail="ngModel">
+            </div>
+           
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="text" class="form-control" ngModel 
+                name="password" #logInPass="ngModel">
+            </div>
+           <button class="btn mb-3" mat-raised-button color="primary">Log In</button>
+           <div><a 
+           (click)="AllredyHasAccount=false"
+           href="javascript;:" class="btn-link mt-3">Don't Have An Account ? </a></div>
+        </form>
+        </ng-container>
+        <ng-container *ngIf="!AllredyHasAccount">
+            <form #signUpForm="ngForm" (ngSubmit)="onSignUp()">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" class="form-control" ngModel 
+                name="email" #sgnUpEmail="ngModel">
+            </div>
+           
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="text" class="form-control" ngModel 
+                name="password" #signUpPass="ngModel">
+            </div>
+            <div class="form-group">
+                <label for="userRole">User Role </label>
+                <select name="userRole" id="userRole"
+                ngModel class="form-control"  #userRole="ngModel">
+                    <option value="buyer">Buyer</option>
+                    <option value="admin">Admin</option>
+                    <option value="superAdmin">SuperAdmin</option>
+                </select>
+            </div>
+          <button class="btn mb-3" mat-raised-button color="primary">Sign Up</button>
+        <div>   <a 
+           (click)="AllredyHasAccount=true"
+           href="javascript:;" class="btn-link">Allready Have An Account ?</a></div>
+        </form>
+        </ng-container>
+        </div>
+       
+    </div>
+</main>
